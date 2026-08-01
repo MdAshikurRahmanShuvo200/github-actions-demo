@@ -1,0 +1,14 @@
+name: My First CI
+
+on:
+    push:
+        branches:
+            - main
+
+jobs:
+    hello:
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: print Message
+              run: echo "Hello Ashik! welcome to Github Actions"
