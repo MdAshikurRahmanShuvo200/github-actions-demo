@@ -15,3 +15,6 @@ jobs:
 
             - name: Show Current Directory
               run: pwd
+            
+            - name: Show Files in Current Directory
+              run: ls -la
